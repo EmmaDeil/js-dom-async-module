@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Interactive To Do List</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>My Interactive To Do List</h1>
+  <ul id="todo-list">
+    <li onclick="toggleTask(this)">Change the window blind <span class="tick">✔</span></li>
+    <li onclick="toggleTask(this)">Finish the team policy document <span class="tick">✔</span></li>
+    <li onclick="toggleTask(this)">Enhance the interface of the website <span class="tick">✔</span></li>
+  </ul>
+
+  <div id="input-section">
+    <input type="text" id="task-input" placeholder="Enter a new task">
+    <button onclick="addTask()">Add</button>
+  </div>
+
+
+  <script src="script.js"></script>
+</body>
+</html>

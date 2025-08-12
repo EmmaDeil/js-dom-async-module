@@ -1,0 +1,42 @@
+body {
+      font-family: Arial, sans-serif;
+      padding: 20px;
+    }
+
+    h1 {
+      color: #333;
+    }
+
+    ul {
+      list-style-type: none;
+      padding: 0;
+      max-width: 400px;
+    }
+
+    li {
+      background: #f4f4f4;
+      color: gray;
+      padding: 10px;
+      margin: 5px 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      cursor: pointer;
+      border-radius: 6px;
+      transition: background 0.3s;
+    }
+
+    li.completed {
+      color: green;
+      background: #eaffea;
+    }
+
+    .tick {
+      visibility: hidden;
+      color: green;
+      font-weight: bold;
+    }
+
+    li.completed .tick {
+      visibility: visible;
+    }
