@@ -14,6 +14,10 @@ function fetchDataWithCallback(callback) {
   }, 2000);
 }
 
+// fetchDataWithCallback(function (message) {
+//   console.log(message);
+// });
+
 fetchDataWithCallback(function (message) {
   console.log(message);
 });
