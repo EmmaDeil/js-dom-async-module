@@ -7,12 +7,33 @@ body {
       color: #333;
     }
 
+
+    #input-section {
+      margin-bottom: 15px;
+    }
+
+    input[type="text"] {
+      padding: 8px;
+      width: 250px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+
+    button {
+      padding: 8px 12px;
+      border: none;
+      background: blue;
+      color: white;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
     ul {
       list-style-type: none;
       padding: 0;
       max-width: 400px;
     }
-
+    
     li {
       background: #f4f4f4;
       color: gray;
